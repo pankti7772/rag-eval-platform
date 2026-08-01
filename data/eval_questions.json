@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is the primary purpose of a Retrieval-Augmented Generation (RAG) architecture?",
+    "ground_truth": "RAG enhances Large Language Models by integrating external domain-specific knowledge bases to reduce hallucinations and ensure accurate, grounded answers."
+  },
+  {
+    "question": "What are the five fundamental stages of a production RAG pipeline?",
+    "ground_truth": "The five stages are Document Ingestion, Chunking Strategy, Vector Embeddings, Vector Database, and Top-K Retrieval."
+  },
+  {
+    "question": "What is the typical chunk size and overlap used in Recursive Character Splitting?",
+    "ground_truth": "Standard chunk size is typically 500 characters with an overlap of 50 to preserve context continuity."
+  },
+  {
+    "question": "Which open-source embedding model is mentioned and what is its vector dimension?",
+    "ground_truth": "sentence-transformers all-MiniLM-L6-v2 is mentioned, which produces 384-dimensional vectors."
+  },
+  {
+    "question": "What algorithm and distance metric does ChromaDB use for local indexing?",
+    "ground_truth": "ChromaDB uses HNSW (Hierarchical Navigable Small World) algorithms with the cosine distance metric."
+  },
+  {
+    "question": "What does the faithfulness metric measure in the RAGAS framework?",
+    "ground_truth": "Faithfulness measures whether every claim in the generated answer is directly supported by the retrieved context."
+  },
+  {
+    "question": "How is a low faithfulness score interpreted in RAG evaluation?",
+    "ground_truth": "A low faithfulness score indicates hallucination in the generated answer."
+  },
+  {
+    "question": "What does Context Precision evaluate in a RAG system?",
+    "ground_truth": "Context Precision evaluates whether the top-ranked retrieved context chunks are genuinely relevant to the user query."
+  },
+  {
+    "question": "What is the difference between Context Recall and Answer Relevancy?",
+    "ground_truth": "Context Recall measures how well the retrieved context covers the ground truth information, whereas Answer Relevancy assesses how directly the answer addresses the user's question."
+  },
+  {
+    "question": "What is the estimated input and output price per million tokens for Google Gemini 2.5 Flash-Lite?",
+    "ground_truth": "Google Gemini 2.5 Flash-Lite is priced at $0.10 per million input tokens and $0.40 per million output tokens."
+  },
+  {
+    "question": "What is the pricing per million tokens for OpenAI GPT-4.1 mini?",
+    "ground_truth": "OpenAI GPT-4.1 mini costs $0.40 per million input tokens and $1.60 per million output tokens."
+  },
+  {
+    "question": "What is the cost of Anthropic Claude Haiku 4.5 per million tokens?",
+    "ground_truth": "Anthropic Claude Haiku 4.5 is priced at $1.00 per million input tokens and $5.00 per million output tokens."
+  },
+  {
+    "question": "Why should engineering teams measure RAG quality metrics?",
+    "ground_truth": "Without systematic evaluation, it is impossible to know whether an LLM is answering faithfully or hallucinating facts."
+  },
+  {
+    "question": "What are key observability signals required for production RAG pipelines?",
+    "ground_truth": "Key observability signals include query latency in milliseconds, token usage counts, USD cost per run, and automated evaluation metrics stored in SQL or data warehouses."
+  },
+  {
+    "question": "What value range is typically set for top-K retrieval?",
+    "ground_truth": "Top-K retrieval is typically set between 3 and 5 most similar document chunks."
+  },
+  {
+    "question": "How do embeddings represent text chunks for similarity search?",
+    "ground_truth": "Embeddings convert text chunks into high-dimensional numerical vectors so that semantic similarity can be computed."
+  },
+  {
+    "question": "Why is document chunk overlap necessary during text splitting?",
+    "ground_truth": "Chunk overlap is necessary to preserve context continuity between adjacent segments."
+  },
+  {
+    "question": "What file formats can be ingested during the Document Ingestion stage?",
+    "ground_truth": "Source documents can be ingested in formats such as PDF, Markdown, or HTML."
+  },
+  {
+    "question": "How does automated logging help with model monitoring over time?",
+    "ground_truth": "Automated logging enables trend analysis and drift detection across latency, cost, and evaluation metrics over time."
+  },
+  {
+    "question": "What is the main advantage of local vector stores like ChromaDB?",
+    "ground_truth": "Local vector stores like ChromaDB provide fast similarity search and can run locally without external database costs."
+  }
+]
